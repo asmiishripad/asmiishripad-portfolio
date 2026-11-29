@@ -83,7 +83,7 @@ export const projects: Project[] = [
       "By systematically varying the values of these models' hyperparameters, I aimed to train and fine-tune BERT and RoBERTa to improve their ability to detect fake news.",
     description:
       "Fake news has traditionally been difficult to detect and classify, as there are various factors to consider, such as the tone of writing, psychological aspects and sentence structure. After reading multiple research papers and articles, I chose my methodology. BERT and RoBERTa models are excellent at generic text classification tasks but struggle with very specific ones. By systematically varying the values of these models' hyperparameters, I aimed to train and fine-tune them to improve their ability to detect fake news. I presented this paper at the ConsILR 2024 conference.",
-    stack: ["Python", "ML"],
+    stack: ["Python", "PyTorch", "Hugging Face Transformers", "pandas"],
     links: [
       {
         label: "Paper",
