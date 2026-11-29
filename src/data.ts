@@ -140,7 +140,7 @@ export const projects: Project[] = [
       "For the Vivriti Science Festival at National Public School, HSR Layout (Bengaluru), I ideated and proposed a chatbot to help visitors find their way around the festival. I built a prototype, implemented feedback, and then deployed the working chatbot, which helped 1,028+ parents find accurate project and venue details.",
     stack: ["Python", "Ollama"],
     outcomes: ["Used by 1,028+ parents during the festival"],
-    links: [],
+    links: [{ label: "Certificate", href: "certificates/vivriti-2024-certificate.webp" }],
     keywords: ["chatbot", "deployment", "user feedback"],
     cover: "chat",
   },
