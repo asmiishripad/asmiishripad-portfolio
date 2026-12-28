@@ -1,22 +1,34 @@
-# Portfolio
+# Asmii Shripad — Portfolio
 
-A single-page portfolio built with **React + TypeScript + Vite**, animated with **Framer Motion**, styled with plain CSS.
+**Live site: [asmiishripad-portfolio.vercel.app](https://asmiishripad-portfolio.vercel.app)**
 
-## Edit your content
-Everything you'll want to change is in **`src/data.ts`**: name, intro words, about, skills, experience (sphere nodes), projects and contact links. Replace the `[placeholders]` and the whole site updates.
+My personal portfolio as a Computer Science freshman at the University of Illinois Urbana-Champaign. It's a single scrolling page with an introduction, an about section, skills, projects and contact details.
 
-- Résumé: drop `resume.pdf` into `public/` and set `resumeUrl: "/resume.pdf"`.
-- Colours and fonts: the tokens at the top of `src/styles.css`.
+## Features
 
-## Run locally
+- **"Ask me" chat**: visitors pick a question and the answer streams in word by word, like a language model replying.
+- **Interactive background**: coloured clusters of points, one per project and labelled with its keywords. The cursor draws attention-style arcs to nearby points, and clicking empty space adds new points.
+- **Project cards**: each card has its own illustrated cover and tilts in 3D on hover. Clicking a card opens a detail view with the description, technologies and links.
+- **Built-in viewers**: my research paper, résumé and certificates open inside the page, with download buttons.
+- **Light and dark mode**, and a layout that works on phones.
+
+## Built with
+
+- [React](https://react.dev) and TypeScript
+- [Vite](https://vitejs.dev) for the build
+- [Framer Motion](https://www.framer.com/motion/) for animations
+- Plain CSS, with an HTML canvas for the background
+- Hosted on [Vercel](https://vercel.com)
+
+
+## Running it locally
+
+Requires [Node.js](https://nodejs.org) 18 or newer.
+
 ```bash
 npm install
 npm run dev
 ```
+Then open http://localhost:5173.
 
-## Deploy to Vercel
-1. Push this folder to a GitHub repository.
-2. On vercel.com → **Add New → Project** → import the repo.
-3. Vercel detects Vite automatically (build: `npm run build`, output: `dist`). Click **Deploy**.
 
-Every push to `main` redeploys; pull requests get preview URLs.
